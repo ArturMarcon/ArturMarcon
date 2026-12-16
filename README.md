@@ -2,7 +2,7 @@
 
 Computer Science graduate (B.Sc., **PUCRS**, Porto Alegre, Brazil) working on research in **distributed systems, virtualization, post-quantum cryptography (PQC) and high-performance computing (HPC)**.
 
-I work as a research intern at the **School of Technology (Escola Politécnica) at PUCRS**, on the *Kubernetes on Bare Metal* project. My work covers system performance analysis, workload isolation, NUMA effects, and automated benchmarking pipelines on bare-metal, virtualized and containerized environments.
+I work as a research intern at the **School of Technology (Escola Politécnica) at PUCRS**. My work covers system performance analysis, workload isolation, virtualized and containerized environments.
 
 [![Lattes](https://img.shields.io/badge/Lattes-CV-0A4C8B?style=flat-square)](https://lattes.cnpq.br/2320185350646766)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--0279--5569-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-0279-5569)
