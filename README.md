@@ -30,14 +30,6 @@ I work as a research intern at the **School of Technology (Escola Politécnica) 
 
 I measured how the NIST-standardized post-quantum signatures affect the performance of Byzantine fault-tolerant consensus. The code is in [QBFT-Smart](https://github.com/ArturMarcon/QBFT-Smart).
 
-## Featured projects
-
-| Project | What it is |
-|---|---|
-| [**QBFT-Smart**](https://github.com/ArturMarcon/QBFT-Smart) | A fork of BFT-SMaRt with post-quantum signatures (Falcon, ML-DSA, SLH-DSA) through Bouncy Castle. *Java* |
-| [**llm-virt-tuning**](https://github.com/ArturMarcon/llm-virt-tuning) | Prompts, rubric and pipeline for grading LLM tuning advice for co-located HPC workloads against measured results. *Python* |
-| [**paralel_fractals**](https://github.com/ArturMarcon/paralel_fractals) | Mandelbrot and Julia sets computed in parallel, with strong and weak scaling experiments, plots and reports. *C* |
-
 ## Tech stack
 
 **Languages:** Java · Python · C · Rust · JavaScript/TypeScript
